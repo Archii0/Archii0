@@ -1,6 +1,6 @@
 ## Archii0
 
-Incoming quant dev. Interested in HPC, financial modelling and hardware.
+Quant dev. Interested in HPC, financial modelling and hardware.
 
 Previously at Jump Trading and Microsoft.
 
@@ -18,9 +18,10 @@ I work on a lot of random stuff.
 
 ### Notes
 
+* SC26 LLVM in HPC Paper
 * UK HPC Team Captain – ISC Student Cluster Competition 2025
 * HRT IC Hack 2026 Prize
 * CyberFirst Scholarship
 * Microsoft SONAR UK Award 2024
-* Presented research on ML-based image segmentation in autonomous systems (ICUR)
-* Finalist, Cambridge Battlecode 2026
+* ICUR 24 Paper - ML-based image segmentation in autonomous systems
+* Cambridge Battlecode 2026 Finalist
