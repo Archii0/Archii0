@@ -25,3 +25,15 @@ I work on a lot of random stuff.
 * Microsoft SONAR UK Award 2024
 * ICUR 24 Paper - ML-based image segmentation in autonomous systems
 * Cambridge Battlecode 2026 Finalist
+
+
+### Open Source
+
+**[xdslproject/xdsl](https://github.com/xdslproject/xdsl)**
+`Stencil dialect`
+
+[![PR #5784](https://img.shields.io/badge/PR_%235784-Merged-238636?logo=github)](https://github.com/xdslproject/xdsl/pull/5784)
+[![PR #5741](https://img.shields.io/badge/PR_%235741-Merged-238636?logo=github)](https://github.com/xdslproject/xdsl/pull/5741)
+[![PR #5731](https://img.shields.io/badge/PR_%235731-Closed-6e7681?logo=github)](https://github.com/xdslproject/xdsl/pull/5731)
+
+
